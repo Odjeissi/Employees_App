@@ -8,37 +8,7 @@ The app lets you add, view, edit, and delete employees. It is deployed with GitL
 
 This project shows the full DevOps flow from code change to deployment:
 
-```text
-Developer
-   |
-   | git push / merge request
-   v
-GitLab Repository
-   |
-   v
-GitLab CI/CD
-   |
-   +--> Pytest
-   |
-   +--> Pylint
-   |
-   +--> Docker Build
-            |
-            v
-       Amazon ECR
-            |
-            v
-   ECS Task Definition
-            |
-            v
-       ECS Service
-            |
-            v
-      Flask Application
-            |
-            v
-     PostgreSQL / RDS
-```
+![diagram](docs/screenshots/diagram.png)
 
 GitLab connects to AWS with OIDC, so I do not need to store permanent AWS access keys in GitLab.
 
